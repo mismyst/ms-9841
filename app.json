@@ -1,0 +1,80 @@
+{
+  "expo": {
+    "name": "ms-98341",
+    "slug": "ms-98341",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "ms98341",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSCameraUsageDescription": "This app needs access to your camera to take photos of completed tasks as proof.",
+        "NSPhotoLibraryUsageDescription": "This app needs access to your photo library to upload proof images of completed tasks."
+      }
+    },
+    "android": {
+      "package": "com.neuva.app",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/icon.png",
+        "backgroundColor": "#E6F4FE"
+      },
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false,
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "android.permission.READ_MEDIA_IMAGES"
+      ]
+    },
+    "web": {
+      "output": "single",
+      "favicon": "./assets/images/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "This app needs access to your photo library to upload proof images of completed tasks.",
+          "cameraPermission": "This app needs access to your camera to take photos of completed tasks as proof."
+        }
+      ],
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/images/splash-icon.png",
+          "imageWidth": 200,
+          "resizeMode": "contain",
+          "backgroundColor": "#ffffff",
+          "dark": {
+            "backgroundColor": "#000000"
+          }
+        }
+      ],
+      "@react-native-community/datetimepicker"
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "77fce257-5809-4bc7-a359-fe4ab8daa78d"
+      }
+    },
+    "androidStatusBar": {
+  "backgroundColor": "#ffffff",
+  "barStyle": "dark-content"
+},
+"androidNavigationBar": {
+  "backgroundColor": "#ffffff",
+  "barStyle": "dark-content"
+}
+
+  }
+}
