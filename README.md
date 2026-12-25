@@ -59,34 +59,6 @@ Then:
 docker compose up --build
 ```
 
-## 📁 Project Structure
-
-```
-app/
-  ├── index.tsx              # Main app entry
-  └── (public)/
-components/
-  ├── LoginFlow.tsx          # Main authentication orchestrator
-  ├── OTPInput.tsx          # Reusable OTP input component
-  ├── TaskListing.tsx       # Main app screen
-  └── onboarding/
-      ├── Step1.tsx         # Name collection
-      ├── Step2.tsx         # College & email
-      ├── Step3.tsx         # Email OTP verification
-      └── Step4.tsx         # Phone OTP verification
-lib/
-  └── supabase.ts           # Supabase client configuration
-```
-
-## 🎨 UI/UX
-
-The app features a clean, modern interface with:
-- Lime green (#CFF56A) background
-- Black (#000) primary buttons and text
-- White input fields
-- Smooth step transitions
-- Progress indicators
-
 ## 🔒 Security
 
 - Row Level Security (RLS) enabled on all tables
@@ -94,15 +66,7 @@ The app features a clean, modern interface with:
 - Secure session storage with AsyncStorage
 - OTP verification for email and phone
 
-## 📱 Screens
 
-### Onboarding Flow
-1. **Splash Screen** - Welcome screen with branding
-2. **Step 1** - First and last name input
-3. **Step 2** - College selection and email input
-4. **Step 3** - Email OTP verification (6 digits)
-5. **Step 4** - Phone number and SMS OTP verification (6 digits)
-6. **Main App** - Task listing screen
 
 ## 🧪 Testing
 
