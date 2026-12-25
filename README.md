@@ -1,4 +1,4 @@
-# Couchpotato - Student Task Management App
+# Suburn - Student Task Management App
 
 A React Native app built with Expo featuring Supabase authentication with email OTP verification.
 
